@@ -4,7 +4,7 @@ Tags: spinitron, radio, music, player, stream
 Requires at least: 5.2
 Tested up to: 7.1
 Requires PHP: 7.2
-Stable tag: 1.2.1
+Stable tag: 1.2.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,9 @@ The following shortcodes are available:
 We will be working on new UI options in future releases.
 
 == Changelog ==
+
+= 1.2.2 =
+- Accessibility: while the stream plays, screen readers now say "Pause" for the button. They used to say "Pause, pressed", which reads as if the stream were paused.
 
 = 1.2.1 =
 - Razorfrog sidebar with help, review and our other plugins on the settings page.

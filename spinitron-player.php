@@ -4,7 +4,7 @@
  * Plugin Name:       Spinitron Player
  * Plugin URI:        https://razorfrog.com/spinitron-player/
  * Description:       A streaming player for radio stations using Spinitron.
- * Version:           1.2.1
+ * Version:           1.2.2
  * Requires at least: 5.2
  * Requires PHP:      7.2
  * Author:            Razorfrog Web Design
@@ -177,7 +177,7 @@ function Spinitron_Play_Button_shortcode() {
              var span = btn.querySelector('.spinitron-stream-button-text');
              if (span) span.textContent = playing ? '<?php echo esc_js(__('Pause', 'spinitron-player')); ?>' : '<?php echo esc_js(__('Play', 'spinitron-player')); ?>';
              btn.setAttribute('aria-label', playing ? '<?php echo esc_js(__('Pause', 'spinitron-player')); ?>' : '<?php echo esc_js(__('Play', 'spinitron-player')); ?>');
-             btn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+             // No aria-pressed: the name already changes, and both together read as "Pause, pressed".
            });
          }
        };

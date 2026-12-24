@@ -16,7 +16,7 @@
 
 if (!defined('ABSPATH')) exit; // Exit if accessed directly
 
-define('SPINITRON_PLAYER_VERSION', '1.2.1');
+define('SPINITRON_PLAYER_VERSION', '1.2.2');
 
 /**
  * Clears the cached "today" show data whenever the plugin has been updated.

@@ -211,6 +211,7 @@ function spinitron_player_sidebar() {
 			'woo-product-dropdown-widget' => array( 'Product Dropdown Widget for WooCommerce', __( 'A dropdown of WooCommerce products, by category, sorted by price, reviews or more.', 'spinitron-player' ) ),
 			'bulk-convert-post-format' => array( 'Bulk Convert Post Format', __( 'Converts all posts in a category to a chosen post format.', 'spinitron-player' ) ),
 			'link-in-bio-report' => array( 'Link in Bio Report', __( 'Counts taps on your Instagram links page and emails a weekly report.', 'spinitron-player' ) ),
+			'accessible-restaurant-menus' => array( 'Accessible Restaurant Menus', __( 'Restaurant menus your staff can keep up to date, printed as accessible HTML.', 'spinitron-player' ) ),
 	);
 	?>
 	<div class="spinp-sidebar">
